@@ -1,0 +1,1 @@
+I will using this page for two main purposes, one is for making some guide to run this things and then, I will use it to upload UML's and stuff like that just to have a better landscape of what I'm doing :)
